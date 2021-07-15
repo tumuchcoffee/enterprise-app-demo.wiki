@@ -11,3 +11,7 @@ Each user is assigned to a role in the system to make security administration ea
 
 ## Menu Customization
 Each role is given access to a predefined set of menu links. If the user doesn't have access to a particular link, it doesn't show in their menu.
+
+## API Authentication
+Security doesn't just apply to the user interface. Each and every API call is also authenticated. If a user doesn't have access, they won't be allowed to return valid data.
+
