@@ -6,6 +6,6 @@ Some organizations will want to change the primary color of an app. We support t
 ## Consistent Styles
 Styles need to be easy to use to keep a consistent style throughout the development process.
 
-# Material Design
+### Material Design
 
-# Bootstrap
+### Bootstrap
