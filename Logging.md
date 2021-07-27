@@ -1,0 +1,2 @@
+## How to log information and errors
+For the first release, the system will log to Google Analytics. And the logging will be routed through an angular service to allow for pointing logging to another repository like Azure Monitoring.
